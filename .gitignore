@@ -1,0 +1,6 @@
+outputs/
+dist/
+.local/
+node_modules/
+.env
+ui/player.png
